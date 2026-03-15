@@ -1,0 +1,26 @@
+
+.question{
+  font-size:18px;
+  margin-bottom:20px;
+}
+
+.option-btn{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  border-radius:6px;
+  background:#2196F3;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+}
+
+.option-btn:hover{
+  background:#1976d2;
+}
+.progress{
+  font-size:14px;
+  color:#666;
+  margin-bottom:10px;
+}

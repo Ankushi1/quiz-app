@@ -1,0 +1,112 @@
+/* BODY */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* allows scrolling */
+  box-sizing: border-box;
+}
+
+/* QUIZ CARD */
+.card {
+  width: 100%; /* remove fixed width */
+  max-width: 480px; /* optional: limit size */
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* Title inside card */
+h1 {
+  color: white;
+  text-align: center;
+  margin-bottom: 35px;
+  font-weight: 600;
+}
+
+/* Progress */
+.progress {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+/* Question */
+.question {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* Option buttons */
+.option-btn {
+  width: 100%;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.option-btn:hover {
+  background: #2563eb;
+  color: white;
+  transform: scale(1.02);
+}
+
+/* Start button */
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+/* Selected option */
+.selected {
+  background: #2563eb;
+  color: white;
+}
+
+.timer{
+  font-size:16px;
+  font-weight:600;
+  color:#ef4444;
+  margin-bottom:10px;
+}

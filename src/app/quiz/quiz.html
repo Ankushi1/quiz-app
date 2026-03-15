@@ -1,0 +1,28 @@
+<div class="card">
+
+<div class="progress-bar">
+<div class="progress-fill" [style.width.%]="getProgress()"></div>
+</div>
+
+<div class="progress">
+Question {{quizService.currentQuestionIndex+1}} /
+{{quizService.questions.length}}
+</div>
+
+<div class="question">
+{{quizService.questions[quizService.currentQuestionIndex].question}}
+</div>
+
+<div *ngFor="let option of quizService.questions[quizService.currentQuestionIndex].options">
+
+<button
+class="option-btn"
+(click)="selectAnswer(option)">
+
+{{option}}
+
+</button>
+
+</div>
+
+</div>
